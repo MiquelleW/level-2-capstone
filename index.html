@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth scroll-pt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Snack Feed | Food Truck</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  </head>
+  <body class="bg-[#F7F1DF] text-[#292929]">
+    <header class="sticky top-0 bg-[#292929] text-white px-4 py-4">
+      <nav class="flex flex-wrap justify-between items-center gap-3">
+        <a href="#" class="text-2xl font-bold">The Snack Feed Food Truck</a>
+        <ul class="flex gap-3">
+          <li>
+            <a href="#menu-items" class="hover:text-[#B22222]">Our Menu</a>
+          </li>
+          <li><a href="#hours" class="hover:text-[#B22222]">Hours</a></li>
+          <li>
+            <a href="#location" class="hover:text-[#B22222]">Locations</a>
+          </li>
+          <li><a href="#chat" class="hover:text-[#B22222]">Ask Us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section class="bg-[#B22222] text-white py-20 px-4 text-center">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold mb-4">From Your Feed to Your Fork.</h1>
+          <p class="text-lg">
+            Bringing your favorite food trends to life with creative,
+            crave-worthy savory snacks. Explore our menu and discover your next
+            favorite bite!
+          </p>
+        </div>
+      </section>
+
+      <!-- Menu Items Section -->
+      <section id="menu-items" class="py-20 px-4">
+        <h2 class="text-3xl font-bold mb-8 text-center">Our Menu</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/pizza-dip.webp"
+              alt="Pizza dip surrounded by garlic knots"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">Pizza Dip & Garlic Knots</h3>
+            <p class="mb-4">
+              Cheesy pizza dip served with warm, buttery garlic knots.
+            </p>
+            <span class="font-bold">$11.99</span>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/philly-eggrolls.jpg"
+              alt="Crispy Philly cheesesteak eggrolls"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">
+              Philly Cheesesteak Eggrolls
+            </h3>
+            <p class="mb-4">
+              Seasoned steak, peppers, onions, and melted cheese wrapped in a
+              crispy eggroll.
+            </p>
+            <span class="font-bold">$9.99</span>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/potato-balls.webp"
+              alt="Golden crispy cheesy potato balls"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">
+              Loaded Potato Cheese Balls
+            </h3>
+            <p class="mb-4">Crispy potato bites packed with cheesy goodness.</p>
+            <span class="font-bold">$8.99</span>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/loaded-fried.webp"
+              alt="Cheeseburger loaded fries topped with seasoned ground beef, melted cheddar, pickles, and burger sauce"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">
+              Cheeseburger Loaded Fries
+            </h3>
+            <p class="mb-4">
+              Loaded fries topped with seasoned beef, melted cheese, and burger
+              toppings.
+            </p>
+            <span class="font-bold">$11.99</span>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/birria-quesdilla.jpg"
+              alt="Birria quesadillas served with consommé for dipping"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">
+              Birria Quesadilla Dippers
+            </h3>
+            <p class="mb-4">
+              Crispy birria quesadillas with melted cheese and consommé for
+              dipping.
+            </p>
+            <span class="font-bold">$12.99</span>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-md">
+            <img
+              src="images/chicken-bites.webp"
+              alt="Hot honey glazed chicken bites with ranch dip"
+              class="w-full h-48 object-cover rounded-lg mb-4"
+            />
+            <h3 class="text-xl font-semibold mb-2">Hot Honey Chicken Bites</h3>
+            <p class="mb-4">
+              Crispy chicken tossed in sweet and spicy hot honey glaze, served
+              with ranch.
+            </p>
+            <span class="font-bold">$10.99</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Hours & Location Section -->
+      <section class="py-20 px-4 bg-[#F0E6D2]">
+        <h2 class="text-3xl font-bold mb-8 text-center">Hours & Location</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Operating Hours -->
+          <article id="hours" class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Operating Hours</h3>
+            <ul class="list-disc pl-5">
+              <li>Monday: Closed</li>
+              <li>Tuesday: 11:00 AM - 7:00 PM</li>
+              <li>Wednesday: 11:00 AM - 7:00 PM</li>
+              <li>Thursday: 11:00 AM - 7:00 PM</li>
+              <li>Friday: 11:00 AM - 9:00 PM</li>
+              <li>Saturday: 11:00 AM - 9:00 PM</li>
+              <li>Sunday: Closed</li>
+            </ul>
+          </article>
+
+          <!-- Location -->
+          <article id="location" class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Our Location</h3>
+            <p class="mb-4">Charlotte, NC</p>
+            <p>
+              Serving the Charlotte area. Follow us for updates on our proposed
+              food truck locations!
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="chat" class="py-16 px-4">
+        <div class="bg-white rounded-2xl shadow-lg border border-[#F0E6D2]">
+          <div class="bg-[#B22222] text-white px-6 py-4">
+            <h2 class="text-lg font-bold mb-2">Ask Our AI Helper!</h2>
+            <p class="mb-4">
+              Have a question about our menu, hours, or locations? Ask us here!
+            </p>
+          </div>
+
+          <div class="p-6">
+            <div id="messages"></div>
+            <div id="status"></div>
+
+            <div class="flex gap-3">
+              <input
+                type="text"
+                id="question"
+                placeholder="Type your message..."
+                class="flex-1 border border-[#F0E6D2] rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[#B22222]"
+              />
+
+              <button
+                id="ask-btn"
+                class="bg-[#B22222] text-white px-4 py-2 rounded-lg hover:bg-[#8B0000]"
+              >
+                Ask Us
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#292929] text-white text-center py-6 text-sm">
+      <p>The Snack Feed Food Truck | From Your Feed to Your Fork.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
