@@ -51,6 +51,25 @@ const products = [
 
 const menuGrid = document.getElementById("menu-grid");
 
+const themeBtn = document.getElementById("theme-btn");
+const hoursSection = document.getElementById("hours-section");
+
+themeBtn.addEventListener("click", function () {
+  document.body.classList.toggle("bg-[#292929]");
+  document.body.classList.toggle("text-white");
+  document.body.classList.toggle("bg-[#F7F1DF]");
+  document.body.classList.toggle("text-[#292929]");
+
+  hoursSection.classList.toggle("bg-[#292929]");
+  hoursSection.classList.toggle("bg-[#F0E6D2]");
+
+  const cards = document.querySelectorAll("article");
+
+  cards.forEach(function (card) {
+    card.classList.toggle("bg-white");
+    card.classList.toggle("bg-[#292929]");
+  });
+});
 products.forEach(function (product) {
   const card = document.createElement("article");
   card.className = "bg-white p-6 rounded-lg shadow-md";
