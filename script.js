@@ -1,5 +1,85 @@
 const proxyURL = "https://proxy-key-3t09.onrender.com/chat";
 
+const products = [
+  {
+    name: "Pizza Dip & Garlic Knots",
+    image: "images/pizza-dip.webp",
+    alt: "Pizza dip surrounded by garlic knots",
+    description: "Cheesy pizza dip served with warm, buttery garlic knots.",
+    price: "$11.99",
+  },
+  {
+    name: "Philly Cheesesteak Eggrolls",
+    image: "images/philly-eggrolls.jpg",
+    alt: "Crispy Philly cheesesteak eggrolls",
+    description:
+      "Seasoned steak, peppers, onions, and melted cheese wrapped in a crispy eggroll.",
+    price: "$9.99",
+  },
+  {
+    name: "Loaded Potato Cheese Balls",
+    image: "images/potato-balls.webp",
+    alt: "Golden crispy cheesy potato balls",
+    description: "Crispy potato bites packed with cheesy goodness.",
+    price: "$8.99",
+  },
+  {
+    name: "Cheeseburger Loaded Fries",
+    image: "images/loaded-fried.webp",
+    alt: "Cheeseburger loaded fries topped with seasoned beef and cheese",
+    description:
+      "Loaded fries topped with seasoned beef, melted cheese, and burger toppings.",
+    price: "$11.99",
+  },
+  {
+    name: "Birria Quesadilla Dippers",
+    image: "images/birria-quesdilla.jpg",
+    alt: "Birria quesadillas served with consommé for dipping",
+    description:
+      "Crispy birria quesadillas with melted cheese and consommé for dipping.",
+    price: "$12.99",
+  },
+  {
+    name: "Hot Honey Chicken Bites",
+    image: "images/chicken-bites.webp",
+    alt: "Hot honey glazed chicken bites with ranch dip",
+    description:
+      "Crispy chicken tossed in sweet and spicy hot honey glaze, served with ranch.",
+    price: "$10.99",
+  },
+];
+
+const menuGrid = document.getElementById("menu-grid");
+
+products.forEach(function (product) {
+  const card = document.createElement("article");
+  card.className = "bg-white p-6 rounded-lg shadow-md";
+
+  const image = document.createElement("img");
+  image.src = product.image;
+  image.alt = product.alt;
+  image.className = "w-full h-48 object-cover rounded-lg mb-4";
+
+  const name = document.createElement("h3");
+  name.textContent = product.name;
+  name.className = "text-xl font-semibold mb-2";
+
+  const description = document.createElement("p");
+  description.textContent = product.description;
+  description.className = "mb-4";
+
+  const price = document.createElement("span");
+  price.textContent = product.price;
+  price.className = "font-bold";
+
+  card.appendChild(image);
+  card.appendChild(name);
+  card.appendChild(description);
+  card.appendChild(price);
+
+  menuGrid.appendChild(card);
+});
+
 const systemPrompt = `
 You are the friendly helper on the website of The Snack Feed Food Truck, a proposed food truck serving the Charlotte, NC area.
 Only answer questions about The Snack Feed, using ONLY the facts below.
