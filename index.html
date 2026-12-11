@@ -8,22 +8,32 @@
   </head>
   <body class="bg-[#F7F1DF] text-[#292929]">
     <header class="sticky top-0 bg-[#292929] text-white px-4 py-4">
-      <nav class="flex flex-wrap justify-between items-center gap-3">
-        <a href="#" class="text-2xl font-bold">The Snack Feed Food Truck</a>
-        <ul class="flex gap-3">
+      <nav class="grid grid-cols-1 lg:grid-cols-3 items-center gap-3">
+        <a
+          href="#"
+          class="text-2xl font-bold justify-self-center lg:justify-self-start"
+        >
+          The Snack Feed Food Truck
+        </a>
+
+        <ul class="flex flex-wrap justify-center gap-3">
           <li>
             <a href="#menu-items" class="hover:text-[#B22222]">Our Menu</a>
           </li>
-          <li><a href="#hours" class="hover:text-[#B22222]">Hours</a></li>
+          <li>
+            <a href="#hours" class="hover:text-[#B22222]">Hours</a>
+          </li>
           <li>
             <a href="#location" class="hover:text-[#B22222]">Locations</a>
           </li>
-          <li><a href="#chat" class="hover:text-[#B22222]">Ask Us</a></li>
+          <li>
+            <a href="#chat" class="hover:text-[#B22222]">Ask Us</a>
+          </li>
         </ul>
 
         <button
           id="theme-btn"
-          class="bg-[#B22222] text-white px-3 py-2 rounded-lg hover:bg-[#8B0000]"
+          class="bg-[#B22222] text-white px-3 py-2 rounded-lg hover:bg-[#8B0000] justify-self-center lg:justify-self-end"
         >
           Dark Mode
         </button>
