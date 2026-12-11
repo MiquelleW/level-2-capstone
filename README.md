@@ -1,6 +1,6 @@
 # The Snack Feed Food Truck Site
 
-The Snack Feed is a proposed food truck concept based in Charlotte, NC. The website features a savory snack menu, business information, and an AI chatbot to help visitors learn more about the food truck.
+The Snack Feed is a food truck concept based in Charlotte, NC. The website features a savory snack menu, business information, and an AI chatbot to help visitors learn more about the food truck.
 
 - **Live Site** [The Snack Feed Food Truck Site](https://miquellew.github.io/level-2-capstone/)
 - **Repo** [github.com/MiquelleW/level-2-capstone](https://github.com/MiquelleW/level-2-capstone)
@@ -9,7 +9,8 @@ The Snack Feed is a proposed food truck concept based in Charlotte, NC. The webs
 
 ## Theme
 
-Theme Description...
+The Snack Feed is a food truck in Charlotte, NC, offering creative savory snacks inspired by popular food trends. The menu features six items, including Philly Cheesesteak Eggrolls, Birria Quesadilla Dippers, and Hot Honey Chicken Bites
+
 The page shows:
 
 - 6 menu items with descriptions and prices
@@ -31,14 +32,16 @@ The page shows:
 - Use only facts that I gave it, never makes up prices or locations.
 - Politely says no to anything else.
 
-The chatbot uses a proxy-key endpoint hosted on Render to handle requests to the AI service. This keeps the API key on the server instead of exposing it in the website's JavaScript.
-
-The system prompt limits the chatbot to answering questions about the food truck's menu, hours, and location. It keeps responses between 1–3 sentences and declines questions that are unrelated to the business.
-
 ## My Challenges
 
-## Challenges Completed
+| Challenge | What it does               | Where the code is             |
+| --------- | -------------------------- | ----------------------------- |
+| A         | Builds product cards w/ JS | `showProducts(list)`          |
+| G         | Theme Button               | A button swaps light and dark |
 
-Challenge A: Products from Data
+## Built With
 
-Challenge G: Theme Button
+- HTML
+- Tailwind CSS
+- Javascript (`fetch`, `async/await`)
+- My proxy-key server on Render + Gemini
